@@ -12,8 +12,6 @@ export const siteInfo = {
   description: "Zach Morrissey, software engineer. Seattle, WA.",
 };
 
-export const googleAnalyticsDestinationId = "G-8YELMJ2WC5";
-
 /**
  * Links to places outside of the site.
  */
